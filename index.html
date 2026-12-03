@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>E-Modul Bahasa Arab: Al-Mihnah (Profesi)</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Plus+Jakarta+Sans:wght@400;600;800&display=swap">
+<style>
+:root{--bg:#f2f6f5;--card:#ffffff;--ink:#12303a;--mute:#4d6a72;--line:#cfdedb;--acc:#0e7c7b;--accink:#ffffff;--hi:#b86e00;--ok:#16794a;--bad:#b3261e;--okbg:#dff3e8;--badbg:#fbe3e1;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1c21;--card:#16282f;--ink:#e6f0ee;--mute:#9db8bc;--line:#2a444c;--acc:#4fc3c1;--accink:#06201f;--hi:#f0b24a;--ok:#6fd6a0;--bad:#ff8a80;--okbg:#17382a;--badbg:#42201e}}
+:root[data-theme="dark"]{--bg:#0e1c21;--card:#16282f;--ink:#e6f0ee;--mute:#9db8bc;--line:#2a444c;--acc:#4fc3c1;--accink:#06201f;--hi:#f0b24a;--ok:#6fd6a0;--bad:#ff8a80;--okbg:#17382a;--badbg:#42201e}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Plus Jakarta Sans",system-ui,sans-serif}
+.ar{font-family:Amiri,"Noto Naskh Arabic",serif;direction:rtl;line-height:1.9}
+main{max-width:760px;margin:0 auto;padding:20px 16px 48px}
+header{padding:28px 0 8px}
+header .ar{font-size:64px;font-weight:700;color:var(--acc);margin:0;line-height:1.3}
+h1{font-size:26px;margin:4px 0 6px;font-weight:800}
+h2{font-size:21px;margin:0 0 6px;font-weight:800}
+p{margin:0 0 10px}
+.mute{color:var(--mute)}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 8px}
+nav a{padding:8px 14px;border:1px solid var(--line);border-radius:999px;color:var(--ink);text-decoration:none;font-weight:600;font-size:14px;background:var(--card)}
+nav a:focus-visible,button:focus-visible,.card:focus-visible{outline:3px solid var(--hi);outline-offset:2px}
+section{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;margin-top:20px}
+ul.goal{padding-left:20px;margin:0}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:6px 0 14px}
+.seg button{border:0;background:transparent;color:var(--ink);padding:9px 16px;font:inherit;font-weight:600;cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--acc);color:var(--accink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.card{border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center;cursor:pointer;background:var(--bg);user-select:none}
+.card .em{font-size:34px;line-height:1.2}
+.card .ar{font-size:30px;font-weight:700;color:var(--acc)}
+.card .id{min-height:24px;font-weight:600;color:var(--hi)}
+.spk{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:8px;padding:5px 10px;cursor:pointer;font:inherit;font-size:14px}
+.pola{display:grid;gap:10px}
+.pola div{border-left:4px solid var(--acc);padding:6px 12px;background:var(--bg);border-radius:0 8px 8px 0}
+.line{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--line)}
+.line:last-child{border:0}
+.who{min-width:54px;font-weight:800;color:var(--hi)}
+.line .ar{font-size:24px;flex:1;text-align:right}
+.tr{font-size:14px;color:var(--mute);text-align:left;direction:ltr;display:none;font-family:inherit}
+.line.on .tr{display:block}
+.q{padding:14px 0;border-bottom:1px solid var(--line)}
+.q:last-of-type{border:0}
+.q .ar{font-size:24px;display:block;text-align:right}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
+.opts button{border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:10px;padding:10px;font:inherit;cursor:pointer;min-height:44px}
+.opts button .ar{font-size:22px;text-align:center}
+.opts button.ok{background:var(--okbg);border-color:var(--ok);color:var(--ok)}
+.opts button.bad{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+.go{border:0;background:var(--acc);color:var(--accink);border-radius:10px;padding:11px 20px;font:inherit;font-weight:800;cursor:pointer}
+#score{font-weight:800;font-size:18px;margin:12px 0}
+#note{font-size:13px;color:var(--bad);min-height:20px}
+footer{margin-top:28px;font-size:14px;color:var(--mute)}
+@media (max-width:480px){header .ar{font-size:52px}.opts{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<p class="ar" lang="ar">الْمِهْنَةُ</p>
+<h1>Al-Mihnah: Profesi dalam Bahasa Arab</h1>
+<p class="mute">E-modul interaktif Bahasa Arab, Madrasah Aliyah Kelas X (Fase E)</p>
+<nav aria-label="Menu">
+<a href="#tujuan">Tujuan</a><a href="#kosakata">Kosakata</a><a href="#pola">Pola kalimat</a><a href="#dialog">Dialog</a><a href="#kuis">Kuis</a>
+</nav>
+</header>
+
+<section id="tujuan">
+<h2>Tujuan belajar</h2>
+<ul class="goal">
+<li>Menyebutkan dan mengartikan nama-nama profesi dalam bahasa Arab.</li>
+<li>Membedakan bentuk <i>mudzakkar</i> dan <i>muannats</i> pada nama profesi.</li>
+<li>Bertanya dan menjawab tentang profesi dan tempat kerja.</li>
+<li>Mempraktikkan dialog sederhana tentang profesi.</li>
+</ul>
+</section>
+
+<section id="kosakata">
+<h2>Kosakata (<i>Mufradāt</i>)</h2>
+<p class="mute">Ketuk kartu untuk melihat artinya. Ketuk tombol Dengar untuk mendengar lafalnya.</p>
+<div class="seg" role="group" aria-label="Pilih bentuk">
+<button id="bm" aria-pressed="true">Laki-laki</button><button id="bf" aria-pressed="false">Perempuan</button>
+</div>
+<div class="grid" id="grid"></div>
+<p id="note" role="status"></p>
+</section>
+
+<section id="pola">
+<h2>Pola kalimat (<i>Tarākīb</i>)</h2>
+<div class="pola">
+<div><span class="ar" lang="ar">مَا مِهْنَتُكَ؟</span> Apa profesimu? <br><span class="ar" lang="ar">أَنَا مُعَلِّمٌ.</span> Saya seorang guru.</div>
+<div><span class="ar" lang="ar">أَيْنَ تَعْمَلُ؟</span> Di mana kamu bekerja? <br><span class="ar" lang="ar">أَعْمَلُ فِي الْمَدْرَسَةِ.</span> Saya bekerja di madrasah.</div>
+<div><span class="ar" lang="ar">مَا مِهْنَةُ أَبِيكَ؟</span> Apa profesi ayahmu? <br><span class="ar" lang="ar">هُوَ طَبِيبٌ.</span> Dia (lk.) seorang dokter.</div>
+<div><span class="ar" lang="ar">هِيَ مُمَرِّضَةٌ.</span> Dia (pr.) seorang perawat.</div>
+</div>
+</section>
+
+<section id="dialog">
+<h2>Dialog (<i>Ḥiwār</i>)</h2>
+<p class="mute">Ketuk Dengar untuk mendengar tiap kalimat, dan Arti untuk melihat terjemahannya.</p>
+<div id="dlg"></div>
+</section>
+
+<section id="kuis">
+<h2>Kuis</h2>
+<p class="mute">Pilih satu jawaban untuk setiap soal. Jawaban langsung dinilai.</p>
+<div id="qs"></div>
+<p id="score" role="status"></p>
+<button class="go" id="reset">Ulangi kuis</button>
+</section>
+
+<footer>Disusun oleh Muhammad Uwais Al Qorny. Mata pelajaran Bahasa Arab MA, Kelas X.</footer>
+</main>
+<script>
+var V=[["مُعَلِّمٌ","مُعَلِّمَةٌ","guru","🧑‍🏫"],["طَبِيبٌ","طَبِيبَةٌ","dokter","🧑‍⚕️"],["مُهَنْدِسٌ","مُهَنْدِسَةٌ","insinyur","👷"],["مُمَرِّضٌ","مُمَرِّضَةٌ","perawat","💉"],["مُحَاسِبٌ","مُحَاسِبَةٌ","akuntan","🧮"],["تَاجِرٌ","تَاجِرَةٌ","pedagang","🛍️"],["فَلَّاحٌ","فَلَّاحَةٌ","petani","🌾"],["سَائِقٌ","سَائِقَةٌ","sopir","🚗"],["شُرْطِيٌّ","شُرْطِيَّةٌ","polisi","👮"],["طَبَّاخٌ","طَبَّاخَةٌ","juru masak","🧑‍🍳"],["مُبَرْمِجٌ","مُبَرْمِجَةٌ","programmer","💻"]];
+var D=[["Ahmad","أَحْمَدُ","السَّلَامُ عَلَيْكُمْ يَا سَارَةُ، مَا مِهْنَةُ أَبِيكِ؟","Assalamualaikum Sarah, apa profesi ayahmu?"],["Sarah","سَارَةُ","وَعَلَيْكُمُ السَّلَامُ، أَبِي طَبِيبٌ.","Waalaikumussalam, ayahku dokter."],["Ahmad","أَحْمَدُ","أَيْنَ يَعْمَلُ؟","Di mana dia bekerja?"],["Sarah","سَارَةُ","يَعْمَلُ فِي الْمُسْتَشْفَى.","Dia bekerja di rumah sakit."],["Ahmad","أَحْمَدُ","وَأُمُّكِ، مَا مِهْنَتُهَا؟","Dan ibumu, apa profesinya?"],["Sarah","سَارَةُ","أُمِّي مُعَلِّمَةٌ فِي الْمَدْرَسَةِ.","Ibuku guru di madrasah."]];
+var Q=[["مُعَلِّمٌ artinya …",["guru","dokter","sopir","polisi"],0],["Kata untuk “dokter” (laki-laki)",["مُهَنْدِسٌ","طَبِيبٌ","تَاجِرٌ","سَائِقٌ"],1],["Bentuk muannats dari مُهَنْدِسٌ",["مُهَنْدِسَةٌ","مُهَنْدِسَانِ","مُهَنْدِسُونَ","مُهَنْدِسَاتٌ"],0],["Jawaban untuk مَا مِهْنَتُكَ؟ (kamu guru laki-laki)",["أَنَا مُعَلِّمٌ","أَنَا فِي الْمَدْرَسَةِ","هُوَ مُعَلِّمٌ","هِيَ مُعَلِّمَةٌ"],0],["Jawaban untuk أَيْنَ يَعْمَلُ الطَّبِيبُ؟",["يَعْمَلُ فِي الْمَدْرَسَةِ","يَعْمَلُ فِي الْمُسْتَشْفَى","يَعْمَلُ فِي الْمَطْعَمِ","يَعْمَلُ فِي الْمَكْتَبِ"],1],["سَائِقٌ artinya …",["sopir","petani","akuntan","juru masak"],0],["Kalimat yang benar untuk “ibuku perawat”",["أُمِّي مُمَرِّضٌ","أُمِّي مُمَرِّضَةٌ","أَبِي مُمَرِّضَةٌ","أُمِّي طَبِيبٌ"],1],["مَا مِهْنَةُ أَبِيكَ؟ artinya …",["Di mana ayahmu bekerja?","Apa profesi ayahmu?","Siapa nama ayahmu?","Apa profesi ibumu?"],1],["شُرْطِيٌّ artinya …",["polisi","pedagang","perawat","programmer"],0],["Lengkapi: هِيَ ____",["طَبَّاخٌ","طَبَّاخَةٌ","مُبَرْمِجٌ","شُرْطِيٌّ"],1]];
+var fem=false,$=function(i){return document.getElementById(i)};
+var isAr=function(s){return /[\u0600-\u06FF]/.test(s)};
+function speak(t){var n=$("note");if(!("speechSynthesis" in window)){n.textContent="Peramban ini belum mendukung suara. Coba Chrome atau Safari.";return}
+n.textContent="";var u=new SpeechSynthesisUtterance(t);u.lang="ar-SA";u.rate=.8;speechSynthesis.cancel();speechSynthesis.speak(u)}
+function cards(){var g=$("grid");g.innerHTML="";V.forEach(function(v){var w=fem?v[1]:v[0];var c=document.createElement("div");c.className="card";c.tabIndex=0;c.setAttribute("role","button");
+c.innerHTML='<div class="em" aria-hidden="true">'+v[3]+'</div><div class="ar" lang="ar">'+w+'</div><div class="id"></div>';
+var b=document.createElement("button");b.className="spk";b.textContent="Dengar";b.onclick=function(e){e.stopPropagation();speak(w)};c.appendChild(b);
+var flip=function(){var d=c.querySelector(".id");d.textContent=d.textContent?"":v[2]+(fem?" (pr.)":" (lk.)")};
+c.onclick=flip;c.onkeydown=function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();flip()}};g.appendChild(c)})}
+function setG(f){fem=f;$("bm").setAttribute("aria-pressed",!f);$("bf").setAttribute("aria-pressed",f);cards()}
+$("bm").onclick=function(){setG(false)};$("bf").onclick=function(){setG(true)};cards();
+D.forEach(function(d){var r=document.createElement("div");r.className="line";
+r.innerHTML='<div class="who">'+d[0]+'</div><div style="flex:1"><div class="ar" lang="ar" style="font-size:24px;text-align:right">'+d[2]+'</div><div class="tr">'+d[3]+'</div><div style="margin-top:6px;display:flex;gap:8px"></div></div>';
+var bx=r.lastChild.lastChild;var a=document.createElement("button");a.className="spk";a.textContent="Dengar";a.onclick=function(){speak(d[2])};
+var t=document.createElement("button");t.className="spk";t.textContent="Arti";t.onclick=function(){r.classList.toggle("on")};bx.appendChild(a);bx.appendChild(t);$("dlg").appendChild(r)});
+var done,right;
+function quiz(){done=0;right=0;$("score").textContent="";var h=$("qs");h.innerHTML="";
+Q.forEach(function(q,i){var e=document.createElement("div");e.className="q";var p=document.createElement("div");p.innerHTML="<b>"+(i+1)+".</b> "+(isAr(q[0])&&!/[a-z]/i.test(q[0])?'<span class="ar" lang="ar">'+q[0]+'</span>':q[0].replace(/([\u0600-\u06FF][\u0600-\u06FF\u0020؟]*[\u0600-\u06FF؟])/g,'<span class="ar" lang="ar">$1</span>'));e.appendChild(p);
+var o=document.createElement("div");o.className="opts";var bs=[];
+q[1].forEach(function(t,k){var b=document.createElement("button");b.innerHTML=isAr(t)?'<span class="ar" lang="ar">'+t+'</span>':t;bs.push(b);
+b.onclick=function(){if(e.dataset.d)return;e.dataset.d=1;done++;
+if(k===q[2]){b.className="ok";right++}else{b.className="bad";bs[q[2]].className="ok"}
+if(done===Q.length){var s=right*10;$("score").textContent="Skor kamu: "+s+" dari 100 ("+right+" benar)."+(s>=75?" Bagus sekali!":" Pelajari lagi kosakata, lalu coba ulangi.")}};o.appendChild(b)});
+e.appendChild(o);h.appendChild(e)})}
+$("reset").onclick=quiz;quiz();
+</script>
+</body>
+</html>
